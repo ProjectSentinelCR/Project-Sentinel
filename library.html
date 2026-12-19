@@ -125,7 +125,7 @@ footer { padding: 35px 15px; color: #ddd; text-shadow: 1px 2px 5px black; }
   const title1 = document.getElementById('title1');
 
   if (title2) {
-    title2.textContent = lang === 'en' ? 'SALTWATER' : 'AGUAS PROFUNDAS';
+    title2.textContent = lang === 'en' ? 'SALTWATER' : 'AGUA SALADA';
   }
 
   if (title1) {
@@ -137,6 +137,10 @@ footer { padding: 35px 15px; color: #ddd; text-shadow: 1px 2px 5px black; }
   document.getElementById('cover2').src =
     lang === 'en' ? 'issue2-cover.png.png' : 'issue2-es/01.png';
   document.documentElement.lang = lang;
+  const brand = lang === 'en' ? 'PROJECT SENTINEL' : 'PROYECTO CENTINELA';
+  document.querySelector('header h1').textContent = brand;
+  document.querySelector('footer').textContent = brand;
+  document.title = lang === 'en' ? 'Project Sentinel | Comic Library' : 'Proyecto Centinela | Biblioteca de cómics';
   document.getElementById('en').classList.toggle('active', lang === 'en');
   document.getElementById('es').classList.toggle('active', lang === 'es');
   document.getElementById('subtitle').textContent =
