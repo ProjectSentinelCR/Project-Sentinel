@@ -110,6 +110,12 @@ footer { padding: 35px 15px; color: #ddd; text-shadow: 1px 2px 5px black; }
       <p id="title2">SALTWATER</p>
       <a class="read" id="link2" href="reader.html?edition=issue2-en">READ COMIC</a>
     </div>
+    <div class="comic">
+      <img id="cover3" src="issue3-en/01.webp" alt="Project Sentinel Issue 3 Access Denied cover">
+      <h3 id="issue3">ISSUE #3</h3>
+      <p id="title3">ACCESS DENIED</p>
+      <a class="read" id="link3" href="reader.html?edition=issue3-en">READ COMIC</a>
+    </div>
   </div>
 </main>
 <footer>PROJECT SENTINEL</footer>
@@ -147,6 +153,18 @@ footer { padding: 35px 15px; color: #ddd; text-shadow: 1px 2px 5px black; }
     lang === 'en' ? 'READ COMIC' : 'LEER CÓMIC';
   document.getElementById('link1').href = 'reader.html?edition=issue1-' + lang;
   document.getElementById('link2').href = 'reader.html?edition=issue2-' + lang;
+  document.getElementById('cover3').src =
+    lang === 'en' ? 'issue3-en/01.webp' : 'issue3-es/01.jpg';
+  document.getElementById('cover3').alt =
+    lang === 'en' ? 'Project Sentinel Issue 3 Access Denied cover' :
+    'Portada de Proyecto Centinela, edición 3: Acceso denegado';
+  document.getElementById('issue3').textContent =
+    lang === 'en' ? 'ISSUE #3' : 'NÚMERO 3';
+  document.getElementById('title3').textContent =
+    lang === 'en' ? 'ACCESS DENIED' : 'ACCESO DENEGADO';
+  document.getElementById('link3').textContent =
+    lang === 'en' ? 'READ COMIC' : 'LEER CÓMIC';
+  document.getElementById('link3').href = 'reader.html?edition=issue3-' + lang;
 }
 </script>
 </body>
