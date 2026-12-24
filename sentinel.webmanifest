@@ -4,7 +4,7 @@
   "id": "/Project-Sentinel/",
   "start_url": "./library.html",
   "scope": "./",
-  "display": "browser",
+  "display": "standalone",
   "background_color": "#070e19",
   "theme_color": "#070e19",
   "icons": [
